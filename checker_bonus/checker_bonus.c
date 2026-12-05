@@ -6,7 +6,7 @@
 /*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 11:26:45 by yahyaoumali       #+#    #+#             */
-/*   Updated: 2026/12/05 18:31:30 by sech-cha         ###   ########.fr       */
+/*   Updated: 2026/12/05 19:16:34 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ int	main(int argc, char **argv)
 	}
 	options = ft_calloc(1, sizeof(t_options));
 	b = ft_init_stack();
-	if (!options || !b || ft_parse_options(argc, argv, options))
+	if (!options || !b || !ft_parse_options_checker(argc, argv))
 	{
 		ft_putstr_fd("Error\n", 2);
 		ft_cleanup(a, b, NULL, options);

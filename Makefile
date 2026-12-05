@@ -39,6 +39,7 @@ PUSH_SWAP_SRC = main.c \
 	bench/bench.c
 
 BONUS_SRC = \
+	$(CHECKER_DIR)/parse_checker_bonus.c \
 	$(CHECKER_DIR)/checker_bonus.c \
 	$(CHECKER_DIR)/checker_operations_bonus.c \
 	$(CHECKER_DIR)/checker_readinput_bonus.c \

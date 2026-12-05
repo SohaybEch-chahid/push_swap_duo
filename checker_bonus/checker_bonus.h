@@ -6,7 +6,7 @@
 /*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 12:29:17 by yahyaoumali       #+#    #+#             */
-/*   Updated: 2026/12/05 18:34:46 by sech-cha         ###   ########.fr       */
+/*   Updated: 2026/12/05 19:15:54 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,5 +23,6 @@ void	call_reverse_rotate(t_stack *a, t_stack *b, int content);
 void	call_op(t_stack *a, t_stack *b, int content);
 void	check_operations(char *s, t_list **head);
 void	reading_input(t_stack *a, t_stack *b, t_list **head);
+int		ft_parse_options_checker(int ac, char **av);
 
 #endif
