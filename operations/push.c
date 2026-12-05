@@ -3,15 +3,29 @@
 /*                                                        :::      ::::::::   */
 /*   push.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: youmali <youmali@student.1337.ma>          +#+  +:+       +#+        */
+/*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 20:56:46 by youmali           #+#    #+#             */
-/*   Updated: 2026/12/03 01:31:57 by sech-cha         ###   ########.fr       */
+/*   Updated: 2026/12/05 12:58:42 by yahyaoumali      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
+void	push_helper(t_stack *stackA, t_stack *stackB, int flg )
+{
+	t_list	*node;
+
+   if(flg == pa)
+   {
+	node = pop(stackA);
+	push(stackB, node);
+   }else{
+	node = pop(stackB);
+	push(stackA, node);
+   }
+	
+}
 void	push_a(t_stack *stackA, t_stack *stackB, t_bench *benvar)
 {
 	t_list	*node;

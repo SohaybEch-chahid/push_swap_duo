@@ -6,7 +6,7 @@ BONUS = checker
 
 FT_PRINTF_DIR = ft_printf
 LIBFT_DIR = Libft
-CHECKER_DIR = push_swap_checker
+CHECKER_DIR = checker_bonus
 GNL_DIR = $(CHECKER_DIR)/get_next_line
 
 FT_PRINTF = $(FT_PRINTF_DIR)/libftprintf.a
@@ -25,7 +25,8 @@ COMMON_SRC = \
 	operations/reverse_rotate.c \
 	operations/push.c \
 	operations/rotate.c \
-	operations/swap.c
+	operations/swap.c \
+	metrics/disorder.c
 
 PUSH_SWAP_SRC = main.c \
 	$(COMMON_SRC) \
@@ -39,9 +40,9 @@ PUSH_SWAP_SRC = main.c \
 	bench/bench.c
 
 BONUS_SRC = \
-	$(CHECKER_DIR)/checker.c \
-	$(CHECKER_DIR)/checker_utils.c \
-	$(CHECKER_DIR)/checker_ops.c \
+	$(CHECKER_DIR)/checker_bonus.c \
+	$(CHECKER_DIR)/checker_operations_bonus.c \
+	$(CHECKER_DIR)/checker_readinput_bonus.c \
 	$(COMMON_SRC) \
 	$(GNL_DIR)/get_next_line.c \
 	$(GNL_DIR)/get_next_line_utils.c
@@ -55,7 +56,7 @@ $(NAME): $(OBJ) $(FT_PRINTF) $(LIBFT)
 
 bonus: $(BONUS)
 
-$(BONUS): $(BONUS_SRC) push_swap.h $(CHECKER_DIR)/checker.h $(FT_PRINTF) $(LIBFT)
+$(BONUS): $(BONUS_SRC) push_swap.h $(CHECKER_DIR)/checker_bonus.h $(FT_PRINTF) $(LIBFT)
 	$(CC) $(CFLAGS) $(BONUS_INCLUDES) $(BONUS_SRC) $(FT_PRINTF) $(LIBFT) -o $(BONUS)
 
 $(FT_PRINTF):

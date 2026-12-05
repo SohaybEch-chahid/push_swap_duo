@@ -6,7 +6,7 @@
 /*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 01:06:41 by sech-cha          #+#    #+#             */
-/*   Updated: 2026/12/05 11:01:00 by yahyaoumali      ###   ########.fr       */
+/*   Updated: 2026/12/05 13:50:46 by yahyaoumali      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -84,6 +84,7 @@ void		swap_a(t_stack *a, t_bench *bench);
 void		swap_b(t_stack *b, t_bench *bench);
 void		swap_ss(t_stack *a, t_stack *b, t_bench *bench);
 void		swap_helper(t_stack *stack);
+void		push_helper(t_stack *stackA, t_stack *stackB, int flg);
 
 /* rotate operations */
 void		rotate_a(t_stack *a, t_bench *bench);
