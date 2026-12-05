@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   bench.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: youmali <youmali@student.1337.ma>          +#+  +:+       +#+        */
+/*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:52:47 by youmali           #+#    #+#             */
-/*   Updated: 2026/12/03 01:45:41 by sech-cha         ###   ########.fr       */
+/*   Updated: 2026/12/05 09:38:41 by yahyaoumali      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ t_bench	*bench_init(t_stack *stack, t_options *op)
 	bench_var = malloc(sizeof(t_bench));
 	if (!bench_var)
 		return (NULL);
-	bench_var->disorder = ft_disorder(stack) * 100;
+	bench_var->disorder =ft_disorder(stack) * 10000;
 	ft_bzero(bench_var->strategy, 30);
 	if (op->simple)
 		ft_memcpy(bench_var->strategy, "Simple / O(n²)", 15);
@@ -58,7 +58,8 @@ void	print_bench(t_bench *benvar)
 {
 	if (!benvar)
 		return ;
-	ft_printf("[bench] disorder: %d%%\n", benvar->disorder);
+	ft_printf("[bench] disorder: %d.%d%d%\n", benvar->disorder/100, (benvar->disorder%100 / 10), benvar->disorder%10);
+	
 	ft_printf("[bench] strategy: %s\n", benvar->strategy);
 	ft_printf("[bench] total_ops: %d\n", benvar->total_ops);
 	ft_printf("[bench] sa: %d sb: %d ss: %d pa: %d pb: %d\n", benvar->op[sa],
