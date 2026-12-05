@@ -6,7 +6,7 @@
 /*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 01:05:45 by sech-cha          #+#    #+#             */
-/*   Updated: 2026/12/05 11:18:14 by yahyaoumali      ###   ########.fr       */
+/*   Updated: 2026/12/05 18:31:43 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,6 +30,8 @@ int	main(int argc, char **argv)
 	t_bench		*bench;
 	t_options	*options;
 
+	if (argc <= 1)
+		return (0);
 	a = ft_create_stack(argc, argv);
 	if (!a)
 		return (ft_putstr_fd("Error\n", 2), 1);
@@ -38,14 +40,15 @@ int	main(int argc, char **argv)
 	if (!options || !b || !ft_parse_options(argc, argv, options))
 	{
 		ft_putstr_fd("Error\n", 2);
-		return (ft_cleanup(a, b, NULL, options), 1);
+		ft_cleanup(a, b, NULL, options);
+		return (1);
 	}
 	assign_index(a);
 	bench = NULL;
 	if (options->bench)
 		bench = bench_init(a, options);
-	if(a->length < 4 && ft_disorder(a)!=0.0)
-		sort_three_numbers(a,bench);
+	if (a->length < 4 && ft_disorder(a) != 0.0)
+		sort_three_numbers(a, bench);
 	if (ft_disorder(a) != 0.0)
 		ft_sort(a, b, bench, options);
 	if (options->bench)

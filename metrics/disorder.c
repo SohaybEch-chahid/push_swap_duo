@@ -6,7 +6,7 @@
 /*   By: youmali <youmali@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 20:26:57 by sech-cha          #+#    #+#             */
-/*   Updated: 2026/12/03 01:34:46 by sech-cha         ###   ########.fr       */
+/*   Updated: 2026/12/05 17:48:11 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,5 +36,7 @@ double	ft_disorder(t_stack *stack)
 		}
 		current = current->next;
 	}
+	if (total_pairs == 0)
+		return (0);
 	return ((double)mistakes / total_pairs);
 }

@@ -6,26 +6,28 @@
 /*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 20:56:46 by youmali           #+#    #+#             */
-/*   Updated: 2026/12/05 12:58:42 by yahyaoumali      ###   ########.fr       */
+/*   Updated: 2026/12/05 17:56:06 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-void	push_helper(t_stack *stackA, t_stack *stackB, int flg )
+void	push_helper(t_stack *stackA, t_stack *stackB, int flg)
 {
 	t_list	*node;
 
-   if(flg == pa)
-   {
-	node = pop(stackA);
-	push(stackB, node);
-   }else{
-	node = pop(stackB);
-	push(stackA, node);
-   }
-	
+	if (flg == pa)
+	{
+		node = pop(stackB);
+		push(stackA, node);
+	}
+	else
+	{
+		node = pop(stackA);
+		push(stackB, node);
+	}
 }
+
 void	push_a(t_stack *stackA, t_stack *stackB, t_bench *benvar)
 {
 	t_list	*node;

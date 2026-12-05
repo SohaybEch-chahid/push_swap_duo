@@ -6,7 +6,7 @@
 /*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 01:06:41 by sech-cha          #+#    #+#             */
-/*   Updated: 2026/12/05 13:50:46 by yahyaoumali      ###   ########.fr       */
+/*   Updated: 2026/12/05 18:31:38 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -104,6 +104,6 @@ int			return_number_position(t_stack *stack, int smallindex);
 void		make_chunks(t_stack *a, t_stack *b, t_bench *bench);
 void		chunk_sort(t_stack *a, t_stack *b, t_bench *bench);
 void		radix_sort(t_stack *a, t_stack *b, t_bench *bench, int nshift);
-void sort_three_numbers(t_stack *stack_A, t_bench *bench_vr);
+void		sort_three_numbers(t_stack *stack_A, t_bench *bench_vr);
 
 #endif

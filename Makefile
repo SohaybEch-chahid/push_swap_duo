@@ -36,7 +36,6 @@ PUSH_SWAP_SRC = main.c \
 	sorting/medium_algorithm.c \
 	sorting/complex_algorithm.c \
 	sorting/helpers.c \
-	metrics/disorder.c \
 	bench/bench.c
 
 BONUS_SRC = \
