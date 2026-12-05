@@ -6,7 +6,7 @@
 /*   By: sech-cha <sech-cha@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 16:50:34 by sech-cha          #+#    #+#             */
-/*   Updated: 2026/12/03 01:31:12 by sech-cha         ###   ########.fr       */
+/*   Updated: 2026/12/05 18:51:52 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -109,10 +109,16 @@ int	ft_parse_numbers(t_stack *stack, char *str)
 	while (numbers[i])
 	{
 		if (!ft_valid_number(numbers[i]) || !ft_in_range(numbers[i]))
-			return (ft_free_split(numbers), 0);
+		{
+			ft_free_split(numbers);
+			return (0);
+		}
 		nb = ft_atoi(numbers[i]);
 		if (!ft_append_number(stack, nb))
-			return (ft_free_split(numbers), 0);
+		{
+			ft_free_split(numbers);
+			return (0);
+		}
 		i++;
 	}
 	ft_free_split(numbers);

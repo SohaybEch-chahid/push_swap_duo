@@ -6,7 +6,7 @@
 /*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 13:11:53 by yahyaoumali       #+#    #+#             */
-/*   Updated: 2026/12/05 17:59:57 by sech-cha         ###   ########.fr       */
+/*   Updated: 2026/12/05 18:50:02 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,11 +33,7 @@ void	reading_input(t_stack *a, t_stack *b, t_list **head)
 		return ;
 	}
 	if (ft_disorder(a) != 0.0 || b->length > 0)
-	{
 		ft_printf("KO\n");
-	}
 	else
-	{
 		ft_printf("OK\n");
-	}
 }

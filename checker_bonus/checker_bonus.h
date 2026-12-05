@@ -14,8 +14,8 @@
 # define CHECKER_BONUS_H
 
 # include "../ft_printf/ft_printf.h"
-# include "get_next_line/get_next_line.h"
 # include "../push_swap.h"
+# include "get_next_line/get_next_line.h"
 
 void	new_operations(t_list **head, int opeartion);
 int		execute_operations(t_stack *a, t_stack *b, t_list **head);

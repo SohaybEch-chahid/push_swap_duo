@@ -6,7 +6,7 @@
 /*   By: sech-cha <sech-cha@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 16:49:48 by sech-cha          #+#    #+#             */
-/*   Updated: 2026/12/03 01:25:18 by sech-cha         ###   ########.fr       */
+/*   Updated: 2026/12/05 18:54:07 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,10 +24,18 @@ t_stack	*ft_create_stack(int ac, char **av)
 	while (i < ac)
 	{
 		if (!ft_is_option(av[i]) && !ft_parse_numbers(s, av[i]))
-			return (ft_free_stack(s), free(s), NULL);
+		{
+			ft_free_stack(s);
+			free(s);
+			return (NULL);
+		}
 		i++;
 	}
 	if (s->length == 0 || !ft_check_duplicates(s))
-		return (ft_free_stack(s), free(s), NULL);
+	{
+		ft_free_stack(s);
+		free(s);
+		return (NULL);
+	}
 	return (s);
 }
