@@ -12,8 +12,9 @@ GNL_DIR = $(CHECKER_DIR)/get_next_line
 FT_PRINTF = $(FT_PRINTF_DIR)/libftprintf.a
 LIBFT = $(LIBFT_DIR)/libft.a
 
-INCLUDES = -I. -I$(FT_PRINTF_DIR) -I$(LIBFT_DIR)
-BONUS_INCLUDES = $(INCLUDES) -I$(CHECKER_DIR) -I$(GNL_DIR)
+INCLUDES = -I. -I $(FT_PRINTF_DIR) -I $(LIBFT_DIR)
+
+BONUS_INCLUDES = $(INCLUDES) -I $(CHECKER_DIR) -I $(GNL_DIR)
 
 COMMON_SRC = \
 	parsing/parse_args.c \

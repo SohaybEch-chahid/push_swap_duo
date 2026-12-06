@@ -6,14 +6,14 @@
 /*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:52:47 by youmali           #+#    #+#             */
-/*   Updated: 2026/12/05 09:38:41 by yahyaoumali      ###   ########.fr       */
+/*   Updated: 2026/12/05 19:31:06 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../ft_printf/ft_printf.h"
 #include "../push_swap.h"
 
-char	*return_complexity(t_bench *benvar, t_options *op)
+static char	*return_complexity(t_bench *benvar, t_options *op)
 {
 	if (op->adaptive)
 	{
