@@ -6,7 +6,7 @@
 /*   By: yahyaoumali <yahyaoumali@student.42.fr>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 17:52:47 by youmali           #+#    #+#             */
-/*   Updated: 2026/12/05 19:31:06 by sech-cha         ###   ########.fr       */
+/*   Updated: 2026/12/06 11:30:44 by sech-cha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,9 +17,9 @@ static char	*return_complexity(t_bench *benvar, t_options *op)
 {
 	if (op->adaptive)
 	{
-		if (benvar->disorder < 20)
+		if (benvar->disorder / 100 < 20)
 			return ("O(n²)");
-		else if (benvar->disorder < 50)
+		else if (benvar->disorder / 100 < 50)
 			return ("O(n√n)");
 		else
 			return ("O(n log n)");
@@ -29,8 +29,7 @@ static char	*return_complexity(t_bench *benvar, t_options *op)
 
 t_bench	*bench_init(t_stack *stack, t_options *op)
 {
-	t_bench		*bench_var;
-	const char	*cx;
+	t_bench	*bench_var;
 
 	bench_var = malloc(sizeof(t_bench));
 	if (!bench_var)
@@ -46,8 +45,8 @@ t_bench	*bench_init(t_stack *stack, t_options *op)
 	else if (op->adaptive)
 	{
 		ft_memcpy(bench_var->strategy, "Adaptive / ", 11);
-		cx = return_complexity(bench_var, op);
-		ft_memcpy(bench_var->strategy + 11, cx, ft_strlen(cx) + 1);
+		ft_memcpy(bench_var->strategy + 11, return_complexity(bench_var, op),
+			30);
 	}
 	bench_var->total_ops = 0;
 	ft_bzero(bench_var->op, sizeof(bench_var->op));
